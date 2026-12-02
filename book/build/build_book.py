@@ -174,11 +174,16 @@ def body_html(toc_map, placeholders=False):
 
 
 def front_html():
+    # The cover artwork is scaled to fit the page, never cropped. Using
+    # object-fit:cover here would cut roughly 50 points off the top and the
+    # bottom of the image and lose the title and the author line.
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
-            '<style>html,body{margin:0;padding:0;height:100%;background:#000}'
-            '.coverpage{width:100%;height:100vh;overflow:hidden}'
-            '.coverpage img{width:100%;height:100%;object-fit:cover;display:block}</style>'
-            '</head><body><div class="coverpage"><img src="file://' + str(BOOK / 'cover.jpg') +
+            '<style>@page{size:Letter;margin:21mm 18mm 18mm 18mm}'
+            'html,body{margin:0;padding:0;background:#ffffff}'
+            '.cover{break-after:page;page-break-after:always;height:238mm;overflow:hidden}'
+            '.cover img{height:238mm;width:auto;max-width:100%;object-fit:contain;display:block;margin:0 auto}'
+            '</style></head><body>'
+            '<div class="cover"><img src="file://' + str(BOOK / 'cover.jpg') +
             '" alt="Welcome to HADES cover"></div></body></html>')
 
 
@@ -200,7 +205,8 @@ with sync_playwright() as p:
            footer_template='<div style="font-family:DejaVu Sans,sans-serif;font-size:7.5pt;color:#8a8378;width:100%;padding:0 18mm;text-align:center;"><span class="pageNumber"></span></div>',
            margin={'top':'16mm','bottom':'14mm','left':'18mm','right':'18mm'})
     else:
-        kw.update(margin={'top':'0','bottom':'0','left':'0','right':'0'})
+        kw.update(display_header_footer=False,
+                  margin={'top':'21mm','bottom':'18mm','left':'18mm','right':'18mm'})
     pg.pdf(**kw)
     b.close()
 ''', encoding='utf-8')

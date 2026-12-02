@@ -1,0 +1,314 @@
+[
+  {
+    "term": "Agility",
+    "pattern": "agilit"
+  },
+  {
+    "term": "Algorithmic diversity",
+    "pattern": "algorithmic diversity|diverse mathematical|diversity"
+  },
+  {
+    "term": "Apple",
+    "pattern": "Apple"
+  },
+  {
+    "term": "AWS KMS",
+    "pattern": "AWS KMS|KMS"
+  },
+  {
+    "term": "Browser defaults",
+    "pattern": "Chrome has|Chrome 131|Firefox 132|Apple 26"
+  },
+  {
+    "term": "CA\\u2009/\\u2009Browser Forum",
+    "pattern": "root programme|root program"
+  },
+  {
+    "term": "Certificate authority readiness",
+    "pattern": "certificate authority|certificate authorit"
+  },
+  {
+    "term": "Certificate Transparency",
+    "pattern": "Certificate Transparency|transparency log"
+  },
+  {
+    "term": "Cipher suite",
+    "pattern": "cipher suite"
+  },
+  {
+    "term": "Cloudflare",
+    "pattern": "Cloudflare"
+  },
+  {
+    "term": "Code signing",
+    "pattern": "code signing|Sigstore|Fulcio"
+  },
+  {
+    "term": "Composite signature",
+    "pattern": "composite"
+  },
+  {
+    "term": "Configuration drift",
+    "pattern": "drift|hardened group|hardened directive|override"
+  },
+  {
+    "term": "CIRG",
+    "pattern": "CIRG|Incident Review Group"
+  },
+  {
+    "term": "Cost, byte",
+    "pattern": "byte cost|bytes on the wire|wire cost|ClientHello that"
+  },
+  {
+    "term": "Cost, compute",
+    "pattern": "compute cost|handshake latency|algorithm-neutral"
+  },
+  {
+    "term": "Deployment patterns",
+    "pattern": "sidecar container|systemd|nginx origin|Apache origin|pipeline gate"
+  },
+  {
+    "term": "Discovery",
+    "pattern": "discovery|inventory|scanner"
+  },
+  {
+    "term": "DigiCert",
+    "pattern": "DigiCert"
+  },
+  {
+    "term": "Downgrade",
+    "pattern": "downgrade|fallback"
+  },
+  {
+    "term": "Ephemerality",
+    "pattern": "ephemeral"
+  },
+  {
+    "term": "Encapsulation",
+    "pattern": "encapsulat"
+  },
+  {
+    "term": "Exception register",
+    "pattern": "exception"
+  },
+  {
+    "term": "Failure modes",
+    "pattern": "failure mode|symptom|drift, in detail|fragmentation, in detail"
+  },
+  {
+    "term": "FIPS 203",
+    "pattern": "FIPS 203|ML-KEM"
+  },
+  {
+    "term": "FIPS 204",
+    "pattern": "FIPS 204|ML-DSA"
+  },
+  {
+    "term": "FIPS 205",
+    "pattern": "FIPS 205|SLH-DSA"
+  },
+  {
+    "term": "FIPS 206",
+    "pattern": "FIPS 206|FN-DSA"
+  },
+  {
+    "term": "Fragmentation",
+    "pattern": "fragment"
+  },
+  {
+    "term": "FrodoKEM",
+    "pattern": "FrodoKEM"
+  },
+  {
+    "term": "Google",
+    "pattern": "Google"
+  },
+  {
+    "term": "Group registry",
+    "pattern": "registry"
+  },
+  {
+    "term": "Harvest-now, decrypt-later",
+    "pattern": "harvest-now|store-now|HNDL|HN-DL"
+  },
+  {
+    "term": "HelloRetryRequest",
+    "pattern": "HelloRetryRequest|retry"
+  },
+  {
+    "term": "HQC",
+    "pattern": "HQC"
+  },
+  {
+    "term": "Hybrid KEM library",
+    "pattern": "internal/hybrid|hybrid key encapsulation mechanism"
+  },
+  {
+    "term": "Identity channel",
+    "pattern": "identity channel|identity document|fingerprint"
+  },
+  {
+    "term": "Implicit rejection",
+    "pattern": "implicit rejection"
+  },
+  {
+    "term": "Inventory",
+    "pattern": "inventory"
+  },
+  {
+    "term": "IKEv2",
+    "pattern": "IKEv2|IPsec"
+  },
+  {
+    "term": "JOSE and COSE",
+    "pattern": "JOSE|COSE"
+  },
+  {
+    "term": "Key exchange",
+    "pattern": "key exchange|key establishment"
+  },
+  {
+    "term": "Key rotation",
+    "pattern": "rotation|rotate"
+  },
+  {
+    "term": "Lattice, module",
+    "pattern": "module lattice|module-lattice|module lattices"
+  },
+  {
+    "term": "Lattice, unstructured",
+    "pattern": "unstructured"
+  },
+  {
+    "term": "LAMPS",
+    "pattern": "LAMPS"
+  },
+  {
+    "term": "Metrics",
+    "pattern": "metric|telemetry|counter"
+  },
+  {
+    "term": "Migration calendar",
+    "pattern": "calendar|2030|2031|2035"
+  },
+  {
+    "term": "ML-DSA",
+    "pattern": "ML-DSA"
+  },
+  {
+    "term": "ML-KEM",
+    "pattern": "ML-KEM"
+  },
+  {
+    "term": "MTU",
+    "pattern": "MTU|path maximum"
+  },
+  {
+    "term": "NIST IR 8547",
+    "pattern": "IR 8547"
+  },
+  {
+    "term": "OpenPGP",
+    "pattern": "OpenPGP"
+  },
+  {
+    "term": "OpenSSH",
+    "pattern": "OpenSSH"
+  },
+  {
+    "term": "Oracle, cloud",
+    "pattern": "Oracle|cloud provider"
+  },
+  {
+    "term": "Policy",
+    "pattern": "policy"
+  },
+  {
+    "term": "Post-quantum certificates",
+    "pattern": "post-quantum certificate|publicly trusted"
+  },
+  {
+    "term": "Quantum-safe identity",
+    "pattern": "quantum-safe identity|pinned fingerprint"
+  },
+  {
+    "term": "Readiness surveys",
+    "pattern": "survey|respondent"
+  },
+  {
+    "term": "Refusal",
+    "pattern": "refus"
+  },
+  {
+    "term": "RFC 9794",
+    "pattern": "RFC 9794"
+  },
+  {
+    "term": "RFC 9954",
+    "pattern": "RFC 9954"
+  },
+  {
+    "term": "RFC 10024",
+    "pattern": "RFC 10024"
+  },
+  {
+    "term": "Runbooks",
+    "pattern": "runbook"
+  },
+  {
+    "term": "Scanner",
+    "pattern": "scanner|probe"
+  },
+  {
+    "term": "Sidecar",
+    "pattern": "sidecar"
+  },
+  {
+    "term": "Signature, detached",
+    "pattern": "detached signature"
+  },
+  {
+    "term": "SLH-DSA",
+    "pattern": "SLH-DSA"
+  },
+  {
+    "term": "S\\u2009/\\u2009MIME",
+    "pattern": "S/MIME|CMS"
+  },
+  {
+    "term": "SSH",
+    "pattern": "SSH"
+  },
+  {
+    "term": "Templates",
+    "pattern": "template"
+  },
+  {
+    "term": "TLS 1.3",
+    "pattern": "TLS 1\\.3"
+  },
+  {
+    "term": "Trusted computing base",
+    "pattern": "trusted computing base|trusted base"
+  },
+  {
+    "term": "VPN",
+    "pattern": "VPN"
+  },
+  {
+    "term": "X25519MLKEM768",
+    "pattern": "X25519MLKEM768"
+  },
+  {
+    "term": "Executive Order 14412",
+    "pattern": "Executive Order 14412|EO 14412"
+  },
+  {
+    "term": "OMB M-26-15",
+    "pattern": "M-26-15"
+  },
+  {
+    "term": "Anthropic lattice finding",
+    "pattern": "Anthropic|lattice finding"
+  }
+]
