@@ -1,0 +1,6 @@
+bin/
+.work/
+*.exe
+coverage.out
+*.pem
+*.key.json

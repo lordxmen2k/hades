@@ -1,0 +1,32 @@
+{
+  "title": "Welcome to HADES: Drop-In Post-Quantum Security for Web Servers and Applications",
+  "description": "HADES (Hybrid, Agile, Drop-in, Ephemeral, Sovereign) is a set of Go components that move a server estate onto post-quantum key exchange without rewriting the applications behind it. It provides a TLS 1.3 sidecar that prefers the hybrid group X25519MLKEM768 and can refuse non-post-quantum clients, a scanner that measures whether an endpoint negotiates a post-quantum group, and an ML-DSA-65 identity channel that works independently of the public web PKI. The software accompanies the book of the same name.",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Mc Kenzie, Gerald Enrique Nelson",
+      "affiliation": "Tico Internet LLC"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "ML-KEM",
+    "ML-DSA",
+    "TLS 1.3",
+    "hybrid key exchange",
+    "cryptographic agility"
+  ],
+  "upload_type": "software",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lordxmen2k/hades",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24758826",
+      "relation": "isDocumentedBy",
+      "scheme": "doi"
+    }
+  ]
+}

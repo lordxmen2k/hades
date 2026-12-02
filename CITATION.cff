@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Welcome to HADES: Drop-In Post-Quantum Security for Web Servers and Applications"
+message: "If you use HADES, please cite the software release and the book it accompanies."
+type: software
+authors:
+  - family-names: "Mc Kenzie"
+    given-names: "Gerald Enrique Nelson"
+    affiliation: "Tico Internet LLC"
+version: "0.1.0"
+date-released: "2026-12-02"
+license: Apache-2.0
+repository-code: "https://github.com/lordxmen2k/hades"
+doi: "10.5281/zenodo.24758826"
+keywords:
+  - post-quantum cryptography
+  - ML-KEM
+  - ML-DSA
+  - TLS 1.3
+  - hybrid key exchange
+  - cryptographic agility
+  - harvest-now-decrypt-later
+abstract: >-
+  HADES is a set of Go components that move a server estate onto post-quantum
+  key exchange without rewriting the applications behind it: a TLS 1.3
+  sidecar, a scanner that measures whether an endpoint negotiates a
+  post-quantum group, and an ML-DSA-65 identity channel for the case where
+  the public web PKI cannot yet issue a quantum-safe certificate.
