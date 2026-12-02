@@ -19,6 +19,13 @@ This repository accompanies the book:
 > Agility in Practice*
 > DOI: [10.5281/zenodo.24758826](https://doi.org/10.5281/zenodo.24758826)
 
+The book is built from source in [book/manuscript](book/manuscript): 26 chapters
+in five parts, 43,312 words, with a glossary, a standards dossier, an algorithm
+parameter reference, a command reference, an annotated bibliography and an
+index. The built PDF is at [book/welcome-to-hades.pdf](book/welcome-to-hades.pdf),
+175 pages. Every code listing in the book is expanded from this repository at
+build time, so the book and the code cannot drift apart.
+
 ## Why this exists
 
 Three facts shape the design.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<rect width="900" height="470" fill="#fbf8f3"/>
+<style>
+  text{font-family:'DejaVu Sans',sans-serif;fill:#1c1c1c}
+  .t{font-size:17px;font-weight:bold}
+  .s{font-size:13px}
+  .xs{font-size:11px;fill:#5b5750}
+  .lbl{font-size:12px;font-weight:bold;fill:#ffffff}
+  .box{fill:#ffffff;stroke:#c9bda9;stroke-width:1.4;rx:4}
+  .ember{fill:#8c2f24;stroke:#6d231b;stroke-width:1.4;rx:4}
+  .steel{fill:#eef0f2;stroke:#9aa3ad;stroke-width:1.4;rx:4}
+  .gold{fill:#f4ead8;stroke:#b08d57;stroke-width:1.4;rx:4}
+  .ln{stroke:#8c2f24;stroke-width:2;fill:none}
+  .ln2{stroke:#9aa3ad;stroke-width:1.6;fill:none}
+  .dash{stroke:#8c2f24;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+</style>
+
+<text x="28" y="38" class="t">Measured handshake sizes, classical and hybrid</text>
+<text x="28" y="60" class="xs">Bytes on the wire. The compute cost of the same configurations is negligible; see Chapter 13.</text>
+<g font-size="12">
+  <text x="28" y="122" class="s">X25519</text>
+    <rect x="250" y="108" width="92.16" height="16" fill="#9aa3ad" rx="2"/>
+    <text x="352.15999999999997" y="121" class="xs">288 B ClientHello</text>
+    <rect x="250" y="128" width="335" height="10" fill="#9aa3ad" opacity="0.55" rx="2"/>
+    <text x="594.565" y="137" class="xs">4345 B handshake</text><text x="28" y="176" class="s">ML-KEM-768</text>
+    <rect x="250" y="162" width="458.88" height="16" fill="#c2603f" rx="2"/>
+    <text x="718.88" y="175" class="xs">1434 B ClientHello</text>
+    <rect x="250" y="182" width="509" height="10" fill="#c2603f" opacity="0.55" rx="2"/>
+    <text x="769.278" y="191" class="xs">6614 B handshake</text><text x="28" y="230" class="s">X25519 + ML-KEM-768</text>
+    <rect x="250" y="216" width="469.12" height="16" fill="#8c2f24" rx="2"/>
+    <text x="729.12" y="229" class="xs">1466 B ClientHello</text>
+    <rect x="250" y="236" width="512" height="10" fill="#8c2f24" opacity="0.55" rx="2"/>
+    <text x="771.742" y="245" class="xs">6646 B handshake</text><text x="28" y="284" class="s">SecP256r1 + ML-KEM-768</text>
+    <rect x="250" y="270" width="479.68" height="16" fill="#8c2f24" rx="2"/>
+    <text x="739.6800000000001" y="283" class="xs">1499 B ClientHello</text>
+    <rect x="250" y="290" width="517" height="10" fill="#8c2f24" opacity="0.55" rx="2"/>
+    <text x="776.824" y="299" class="xs">6712 B handshake</text><text x="28" y="338" class="s">SecP384r1 + ML-KEM-1024</text>
+    <rect x="250" y="324" width="612.8000000000001" height="16" fill="#6d231b" rx="2"/>
+    <text x="872.8000000000001" y="337" class="xs">1915 B ClientHello</text>
+    <rect x="250" y="344" width="581" height="10" fill="#6d231b" opacity="0.55" rx="2"/>
+    <text x="840.888" y="353" class="xs">7544 B handshake</text>
+</g>
+<line x1="250" y1="96" x2="250" y2="390" stroke="#c9bda9" stroke-width="1.4"/>
+<rect x="28" y="392" width="844" height="54" class="gold"/>
+<text x="48" y="414" class="s">The 1,400-byte path maximum is drawn from the past: a 1,466-byte ClientHello does not fit inside one segment on many paths,</text>
+<text x="48" y="436" class="s">and that, not the computation, is where the operational cost of the transition is paid.</text>
+<text x="28" y="462" class="xs" font-size="9">Figure 4.1</text>
+</svg>

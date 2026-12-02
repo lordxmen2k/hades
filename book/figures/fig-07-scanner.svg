@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<rect width="900" height="470" fill="#fbf8f3"/>
+<style>
+  text{font-family:'DejaVu Sans',sans-serif;fill:#1c1c1c}
+  .t{font-size:17px;font-weight:bold}
+  .s{font-size:13px}
+  .xs{font-size:11px;fill:#5b5750}
+  .lbl{font-size:12px;font-weight:bold;fill:#ffffff}
+  .box{fill:#ffffff;stroke:#c9bda9;stroke-width:1.4;rx:4}
+  .ember{fill:#8c2f24;stroke:#6d231b;stroke-width:1.4;rx:4}
+  .steel{fill:#eef0f2;stroke:#9aa3ad;stroke-width:1.4;rx:4}
+  .gold{fill:#f4ead8;stroke:#b08d57;stroke-width:1.4;rx:4}
+  .ln{stroke:#8c2f24;stroke-width:2;fill:none}
+  .ln2{stroke:#9aa3ad;stroke-width:1.6;fill:none}
+  .dash{stroke:#8c2f24;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+</style>
+
+<text x="28" y="36" class="t">Three probes, three different questions</text>
+<text x="28" y="58" class="xs">Every probe reads the negotiated group back from the TLS connection state. Nothing is inferred from configuration.</text>
+<g>
+  <rect x="28" y="92" width="844" height="62" class="box"/>
+  <text x="48" y="116" class="s" font-weight="bold">Probe 1: the client's own preference order</text>
+  <text x="48" y="138" class="xs">Answers: what would a modern client actually negotiate? This is the number an estate is judged on.</text>
+
+  <rect x="28" y="168" width="844" height="62" class="box"/>
+  <text x="48" y="192" class="s" font-weight="bold">Probe 2: the client restricted to X25519MLKEM768 only</text>
+  <text x="48" y="214" class="xs">Answers: does the endpoint support the hybrid group at all, regardless of what it prefers? Failure means a capability gap.</text>
+
+  <rect x="28" y="244" width="844" height="62" class="box"/>
+  <text x="48" y="268" class="s" font-weight="bold">Probe 3: the client restricted to X25519 only</text>
+  <text x="48" y="290" class="xs">Answers: is the classical path still open? This is the path that an endpoint without a PQ group will fall back to.</text>
+</g>
+<rect x="28" y="326" width="844" height="112" class="gold"/>
+<text x="48" y="350" class="s" font-weight="bold">Reading the combination</text>
+<text x="48" y="372" class="s">Probe 2 fails: the endpoint needs a software upgrade or a sidecar.</text>
+<text x="48" y="392" class="s">Probe 2 succeeds but probe 1 negotiates classical: the endpoint is capable and misconfigured. The fix is one line of configuration,</text>
+<text x="48" y="410" class="s">and this is the largest pile in almost every estate.</text>
+<text x="48" y="430" class="xs">The scanner skips certificate verification on purpose: it measures the key exchange, and trust is a separate question.</text>
+<text x="28" y="456" class="xs">Figure 7.1</text>
+</svg>

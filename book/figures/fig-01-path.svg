@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<rect width="900" height="470" fill="#fbf8f3"/>
+<style>
+  text{font-family:'DejaVu Sans',sans-serif;fill:#1c1c1c}
+  .t{font-size:17px;font-weight:bold}
+  .s{font-size:13px}
+  .xs{font-size:11px;fill:#5b5750}
+  .lbl{font-size:12px;font-weight:bold;fill:#ffffff}
+  .box{fill:#ffffff;stroke:#c9bda9;stroke-width:1.4;rx:4}
+  .ember{fill:#8c2f24;stroke:#6d231b;stroke-width:1.4;rx:4}
+  .steel{fill:#eef0f2;stroke:#9aa3ad;stroke-width:1.4;rx:4}
+  .gold{fill:#f4ead8;stroke:#b08d57;stroke-width:1.4;rx:4}
+  .ln{stroke:#8c2f24;stroke-width:2;fill:none}
+  .ln2{stroke:#9aa3ad;stroke-width:1.6;fill:none}
+  .dash{stroke:#8c2f24;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+</style>
+
+<text x="28" y="38" class="t">The request path and who owns the cryptography on each leg</text>
+<text x="28" y="60" class="xs">Post-quantum protection as of September 2026, measured at the public edge and probed at the origin</text>
+<g>
+  <rect x="28" y="96" width="150" height="64" class="ember"/>
+  <text x="103" y="124" class="lbl" text-anchor="middle">Browser</text>
+  <text x="103" y="142" class="lbl" text-anchor="middle">hybrid KEX</text>
+  <rect x="240" y="96" width="170" height="64" class="ember"/>
+  <text x="325" y="124" class="lbl" text-anchor="middle">Content delivery</text>
+  <text x="325" y="142" class="lbl" text-anchor="middle">network edge</text>
+  <rect x="472" y="96" width="170" height="64" class="gold"/>
+  <text x="557" y="124" class="s" text-anchor="middle" font-weight="bold">Origin server</text>
+  <text x="557" y="142" class="xs" text-anchor="middle">12.8% support a PQ group</text>
+  <rect x="704" y="96" width="168" height="64" class="steel"/>
+  <text x="788" y="124" class="s" text-anchor="middle" font-weight="bold">Internal services</text>
+  <text x="788" y="142" class="xs" text-anchor="middle">almost entirely classical</text>
+
+  <path d="M178 128 L236 128" class="ln"/>
+  <path d="M410 128 L468 128" class="dash"/>
+  <path d="M642 128 L700 128" class="dash"/>
+
+  <text x="207" y="118" class="xs" text-anchor="middle">leg 1</text>
+  <text x="439" y="118" class="xs" text-anchor="middle">leg 2</text>
+  <text x="671" y="118" class="xs" text-anchor="middle">leg 3</text>
+</g>
+
+<rect x="28" y="196" width="416" height="150" class="box"/>
+<text x="48" y="224" class="t" font-size="15">Protected today</text>
+<text x="48" y="248" class="s">The visitor connection. Every major browser negotiates</text>
+<text x="48" y="266" class="s">X25519MLKEM768 by default, and the network terminates it.</text>
+<text x="48" y="284" class="s">Roughly 70% of browser traffic to a large network is</text>
+<text x="48" y="302" class="s">protected with hybrid ML-KEM, with no action by the operator.</text>
+<text x="48" y="328" class="xs">Measured: Cloudflare Radar, September 2026.</text>
+
+<rect x="462" y="196" width="410" height="150" class="box"/>
+<text x="482" y="224" class="t" font-size="15">Still classical</text>
+<text x="482" y="248" class="s">The origin leg, the internal leg, and every identity</text>
+<text x="482" y="266" class="s">that asserts who a server is. The certificate ecosystem</text>
+<text x="482" y="284" class="s">cannot supply a publicly trusted post-quantum certificate,</text>
+<text x="482" y="302" class="s">so the second problem needs a different mechanism.</text>
+<text x="482" y="328" class="xs">This is the territory of Parts IV and V.</text>
+
+<text x="28" y="392" class="xs">The five segments of the path: visitor to edge, edge to origin, application to dependency, signing layer, storage layer.</text>
+<text x="28" y="410" class="xs">Each has a different owner, a different clock, and a different maturity. Parts III and IV map them to products and to gaps.</text>
+<text x="28" y="440" class="xs">Figure 1.1</text>
+</svg>

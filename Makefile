@@ -2,7 +2,7 @@ GO ?= go
 BIN := bin
 PKGS := ./...
 
-.PHONY: all build test vet fmt fmt-check tidy clean run-scan
+.PHONY: all build test vet fmt fmt-check tidy clean run-scan book
 
 all: fmt-check vet test build
 
@@ -29,3 +29,9 @@ tidy:
 
 clean:
 	rm -rf $(BIN)
+
+# Build the book PDF from the manuscript in book/manuscript.
+# Requires python3 with playwright and pypdf, pandoc, and a Chromium binary.
+book:
+	python3 book/build/insert_figures.py
+	python3 book/build/build_book.py

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<rect width="900" height="470" fill="#fbf8f3"/>
+<style>
+  text{font-family:'DejaVu Sans',sans-serif;fill:#1c1c1c}
+  .t{font-size:17px;font-weight:bold}
+  .s{font-size:13px}
+  .xs{font-size:11px;fill:#5b5750}
+  .lbl{font-size:12px;font-weight:bold;fill:#ffffff}
+  .box{fill:#ffffff;stroke:#c9bda9;stroke-width:1.4;rx:4}
+  .ember{fill:#8c2f24;stroke:#6d231b;stroke-width:1.4;rx:4}
+  .steel{fill:#eef0f2;stroke:#9aa3ad;stroke-width:1.4;rx:4}
+  .gold{fill:#f4ead8;stroke:#b08d57;stroke-width:1.4;rx:4}
+  .ln{stroke:#8c2f24;stroke-width:2;fill:none}
+  .ln2{stroke:#9aa3ad;stroke-width:1.6;fill:none}
+  .dash{stroke:#8c2f24;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+</style>
+
+<text x="28" y="36" class="t">How a policy becomes a negotiated group</text>
+<text x="28" y="58" class="xs">The peer does not choose. The policy states what is acceptable, and the server enforces it.</text>
+<rect x="28" y="96" width="230" height="64" class="box"/>
+<text x="48" y="122" class="s" font-weight="bold">Policy</text>
+<text x="48" y="142" class="xs">min TLS version</text>
+<text x="48" y="156" class="xs">require post-quantum</text>
+<text x="48" y="170" class="xs">preferred groups</text>
+
+<rect x="330" y="96" width="230" height="64" class="box"/>
+<text x="350" y="122" class="s" font-weight="bold">Effective group list</text>
+<text x="350" y="142" class="xs">classical groups dropped when</text>
+<text x="350" y="156" class="xs">post-quantum is required</text>
+
+<rect x="632" y="96" width="240" height="64" class="ember"/>
+<text x="652" y="122" class="lbl">TLS curve preferences</text>
+<text x="652" y="142" class="xs" fill="#f3e2df">the only place the choice is enforced</text>
+
+<path d="M258 128 L326 128" class="ln"/>
+<path d="M560 128 L628 128" class="ln"/>
+
+<path d="M752 160 L752 212" class="ln"/>
+<text x="752" y="200" class="xs" text-anchor="middle">client hello arrives</text>
+
+<path d="M752 212 L470 212" class="ln2"/>
+<text x="610" y="202" class="xs" text-anchor="middle">first mutually supported group in server preference order</text>
+
+<rect x="300" y="232" width="340" height="58" class="gold"/>
+<text x="320" y="256" class="s" font-weight="bold">Handshake completes with that group</text>
+<text x="320" y="276" class="xs">the group is read from the connection state and counted</text>
+
+<rect x="28" y="232" width="230" height="58" class="steel"/>
+<text x="48" y="256" class="s" font-weight="bold">No acceptable group</text>
+<text x="48" y="276" class="xs">handshake refused, and counted</text>
+<path d="M296 261 L200 261" class="ln"/>
+
+<rect x="28" y="320" width="844" height="110" class="box"/>
+<text x="48" y="344" class="s" font-weight="bold">The consequence that matters</text>
+<text x="48" y="366" class="s">A client that cannot meet the policy is refused, not accommodated. The refusal is visible to the client, counted by the</text>
+<text x="48" y="384" class="s">sidecar, and impossible to mistake for a successful classical connection. That is the difference between a migration</text>
+<text x="48" y="402" class="s">that can be proven and a migration that can only be asserted.</text>
+<text x="48" y="422" class="xs">To add a new algorithm: one line in the registry, one line in the policy, no release.</text>
+<text x="28" y="448" class="xs">Figure 6.1</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470">
+<rect width="900" height="470" fill="#fbf8f3"/>
+<style>
+  text{font-family:'DejaVu Sans',sans-serif;fill:#1c1c1c}
+  .t{font-size:17px;font-weight:bold}
+  .s{font-size:13px}
+  .xs{font-size:11px;fill:#5b5750}
+  .lbl{font-size:12px;font-weight:bold;fill:#ffffff}
+  .box{fill:#ffffff;stroke:#c9bda9;stroke-width:1.4;rx:4}
+  .ember{fill:#8c2f24;stroke:#6d231b;stroke-width:1.4;rx:4}
+  .steel{fill:#eef0f2;stroke:#9aa3ad;stroke-width:1.4;rx:4}
+  .gold{fill:#f4ead8;stroke:#b08d57;stroke-width:1.4;rx:4}
+  .ln{stroke:#8c2f24;stroke-width:2;fill:none}
+  .ln2{stroke:#9aa3ad;stroke-width:1.6;fill:none}
+  .dash{stroke:#8c2f24;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+</style>
+
+<text x="28" y="36" class="t">Deployment topology</text>
+<text x="28" y="58" class="xs">The application is published only on the internal network, so it is reachable only by the sidecar.</text>
+<rect x="28" y="92" width="240" height="250" class="box" rx="6"/>
+<text x="48" y="118" class="s" font-weight="bold">Public network</text>
+<rect x="56" y="138" width="184" height="46" class="steel"/>
+<text x="148" y="166" class="s" text-anchor="middle" font-weight="bold">Load balancer</text>
+<rect x="56" y="202" width="184" height="46" class="steel"/>
+<text x="148" y="230" class="s" text-anchor="middle" font-weight="bold">Content delivery network</text>
+<rect x="56" y="266" width="184" height="46" class="gold"/>
+<text x="148" y="294" class="s" text-anchor="middle" font-weight="bold">Scanner and gate</text>
+
+<rect x="330" y="92" width="542" height="250" class="box" rx="6"/>
+<text x="350" y="118" class="s" font-weight="bold">Host, shared network namespace</text>
+<rect x="360" y="140" width="230" height="88" class="ember"/>
+<text x="475" y="168" class="lbl" text-anchor="middle">hades sidecar</text>
+<text x="475" y="186" class="xs" text-anchor="middle" fill="#f3e2df">terminates TLS 1.3</text>
+<text x="475" y="202" class="xs" text-anchor="middle" fill="#f3e2df">counts the negotiated group</text>
+<text x="475" y="218" class="xs" text-anchor="middle" fill="#f3e2df">publishes metrics</text>
+<rect x="620" y="140" width="220" height="88" class="steel"/>
+<text x="730" y="170" class="s" text-anchor="middle" font-weight="bold">Application</text>
+<text x="730" y="190" class="xs" text-anchor="middle">unchanged</text>
+<text x="730" y="208" class="xs" text-anchor="middle">no cryptography</text>
+<path d="M590 184 L616 184" class="ln2"/>
+<text x="603" y="176" class="xs" text-anchor="middle">loopback</text>
+<rect x="360" y="250" width="230" height="66" class="gold"/>
+<text x="475" y="274" class="s" text-anchor="middle" font-weight="bold">Identity and inventory</text>
+<text x="475" y="294" class="xs" text-anchor="middle">ML-DSA-65 fingerprint pinned</text>
+<text x="475" y="308" class="xs" text-anchor="middle">by the peer, out of band</text>
+
+<path d="M268 161 L356 161" class="ln"/>
+<path d="M268 225 L356 225" class="ln"/>
+<text x="312" y="150" class="xs" text-anchor="middle">TLS 1.3</text>
+<text x="312" y="244" class="xs" text-anchor="middle">probe</text>
+
+<rect x="28" y="360" width="844" height="76" class="gold"/>
+<text x="48" y="384" class="s">The application port is published only on the internal network. A protection that can be bypassed by a configuration change is not</text>
+<text x="48" y="404" class="s">a protection, and the network policy is what makes it one. The sidecar's handshake counter should track the traffic</text>
+<text x="48" y="424" class="s">the load balancer reports; a persistent difference between them is the signal that traffic is bypassing it.</text>
+<text x="28" y="456" class="xs">Figure 8.1</text>
+</svg>
